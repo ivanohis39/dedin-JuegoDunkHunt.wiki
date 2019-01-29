@@ -1,0 +1,1 @@
+<div> Las mejoras consistirían principalmente, en introducir selección de modo, es decir, poder disparar a patos, platos u otros objetos. Selección de arma. Y añadirle nuevos niveles y dificultades.</div>
