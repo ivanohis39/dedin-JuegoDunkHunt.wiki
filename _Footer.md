@@ -1,1 +1,1 @@
-[https://github.com/ivanohis39/dedin-JuegoDunkHunt/wiki/Manual-Usuario](Manual Juego)
+[Manual Juego](https://github.com/ivanohis39/dedin-JuegoDunkHunt/wiki/Manual-Usuario)
