@@ -2,3 +2,4 @@
 
 [Manual Juego](https://github.com/ivanohis39/dedin-JuegoDunkHunt/wiki/Manual-Usuario)
 [Mejoras Propuestas](https://github.com/ivanohis39/dedin-JuegoDunkHunt/wiki/Mejoras-propuestas)
+[Página web del autor](https://github.com/ivanohis39)
